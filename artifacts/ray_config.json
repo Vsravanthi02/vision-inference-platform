@@ -1,0 +1,6 @@
+{
+  "num_workers": 2,
+  "cpus_per_worker": 2,
+  "gpus_per_worker": 0.5,
+  "device": "cuda"
+}

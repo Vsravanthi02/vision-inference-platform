@@ -1,0 +1,34 @@
+# Virtual environment
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Ray
+ray_tmp/
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+

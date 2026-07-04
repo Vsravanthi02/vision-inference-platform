@@ -1,0 +1,5 @@
+{
+  "success_threshold": 0.9,
+  "variance_threshold": 0.5,
+  "stage_decision": "Staging"
+}

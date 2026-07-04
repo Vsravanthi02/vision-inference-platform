@@ -1,0 +1,13 @@
+{
+  "Advanced / Custom Visuals": 0,
+  "Comparison Charts": 1,
+  "Correlation / Relationship Charts": 2,
+  "Distribution Charts": 3,
+  "Geospatial Charts": 4,
+  "Hierarchical Charts": 5,
+  "Part-to-Whole Charts": 6,
+  "Ranking / Order Charts": 7,
+  "Statistical & Analytical Visuals": 8,
+  "Text-based or Table Visuals": 9,
+  "Trend / Time Series Charts": 10
+}

@@ -1,0 +1,10 @@
+{
+  "augmentations": [
+    "original",
+    "horizontal_flip",
+    "rotate(+2deg)",
+    "rotate(-2deg)",
+    "brightness(1.1)",
+    "contrast(1.1)"
+  ]
+}

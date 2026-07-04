@@ -1,0 +1,5 @@
+{
+  "backbone": "vit_base_patch16_224",
+  "embedding_dim": 768,
+  "feature_layer": "ViT backbone (no head)"
+}

@@ -1,0 +1,12 @@
+{
+  "augmentations": [
+    "original",
+    "horizontal_flip",
+    "rotate(+2)",
+    "rotate(-2)",
+    "brightness(1.1)",
+    "contrast(1.1)"
+  ],
+  "augmentations_per_image": 6,
+  "autocast_used": true
+}

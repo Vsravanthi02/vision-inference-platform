@@ -1,0 +1,849 @@
+{
+  "arc-diagram": {
+    "num_embeddings": 18,
+    "variance": 2.320974111557007,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "area-chart": {
+    "num_embeddings": 18,
+    "variance": 3.4252054691314697,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "bar-chart": {
+    "num_embeddings": 18,
+    "variance": 3.201050281524658,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "bar-circle-chart": {
+    "num_embeddings": 18,
+    "variance": 2.179550886154175,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "bar-in-bar-chart": {
+    "num_embeddings": 18,
+    "variance": 3.3534207344055176,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "bar-line-chart": {
+    "num_embeddings": 18,
+    "variance": 2.560096502304077,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "bar-outline-chart": {
+    "num_embeddings": 18,
+    "variance": 3.195627212524414,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "bar-text-chart": {
+    "num_embeddings": 18,
+    "variance": 2.1549837589263916,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "barbells-chart": {
+    "num_embeddings": 18,
+    "variance": 2.62150502204895,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0000001192092896,
+    "num_errors": 0
+  },
+  "barcode-chart": {
+    "num_embeddings": 18,
+    "variance": 2.3579907417297363,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999998807907104,
+    "num_errors": 0
+  },
+  "box-plot": {
+    "num_embeddings": 18,
+    "variance": 2.2695062160491943,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "box-whisker-plot": {
+    "num_embeddings": 18,
+    "variance": 2.7574267387390137,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "bubble-chart": {
+    "num_embeddings": 18,
+    "variance": 1.6070630550384521,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "bullet-chart": {
+    "num_embeddings": 18,
+    "variance": 2.965825319290161,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "bump-chart": {
+    "num_embeddings": 18,
+    "variance": 2.4306769371032715,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "bump-chart-curvy": {
+    "num_embeddings": 18,
+    "variance": 2.957305669784546,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "bump-chart-curvy-radial": {
+    "num_embeddings": 18,
+    "variance": 2.8007287979125977,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "calendar-view": {
+    "num_embeddings": 18,
+    "variance": 2.6095995903015137,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "cleveland-dot-plot": {
+    "num_embeddings": 18,
+    "variance": 2.077263116836548,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999998807907104,
+    "num_errors": 0
+  },
+  "comet-chart": {
+    "num_embeddings": 18,
+    "variance": 2.34541392326355,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "compound-pictogram": {
+    "num_embeddings": 18,
+    "variance": 2.4710774421691895,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "correlation-heatmap": {
+    "num_embeddings": 18,
+    "variance": 1.761135220527649,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "coxcomb-chart": {
+    "num_embeddings": 18,
+    "variance": 2.5997583866119385,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "donut-chart": {
+    "num_embeddings": 18,
+    "variance": 2.877713680267334,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "donut-radial-progress": {
+    "num_embeddings": 18,
+    "variance": 2.989300489425659,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "dot-strip-plot": {
+    "num_embeddings": 18,
+    "variance": 2.826220989227295,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "dual-axis-bar-line": {
+    "num_embeddings": 18,
+    "variance": 2.2049825191497803,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0000001192092896,
+    "num_errors": 0
+  },
+  "dual-axis-stacked-bar-line": {
+    "num_embeddings": 18,
+    "variance": 2.1333417892456055,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "dumbbell-chart": {
+    "num_embeddings": 18,
+    "variance": 2.5573253631591797,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0000001192092896,
+    "num_errors": 0
+  },
+  "Filled Map": {
+    "num_embeddings": 18,
+    "variance": 3.0502545833587646,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "filled-shape-chart": {
+    "num_embeddings": 18,
+    "variance": 2.709721803665161,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "gantt-chart": {
+    "num_embeddings": 18,
+    "variance": 3.153146982192993,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999998807907104,
+    "num_errors": 0
+  },
+  "funnel-chart": {
+    "num_embeddings": 18,
+    "variance": 2.9298739433288574,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "gauge": {
+    "num_embeddings": 18,
+    "variance": 2.154402256011963,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "gantt-circle-chart": {
+    "num_embeddings": 18,
+    "variance": 2.5733022689819336,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "grouped-bar-chart": {
+    "num_embeddings": 18,
+    "variance": 1.9422340393066406,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "handoff-chart": {
+    "num_embeddings": 18,
+    "variance": 1.8362141847610474,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "heatmap": {
+    "num_embeddings": 18,
+    "variance": 1.976453185081482,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "highlight-table-radial": {
+    "num_embeddings": 18,
+    "variance": 1.936859369277954,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "histogram": {
+    "num_embeddings": 18,
+    "variance": 2.799177408218384,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "histogram-area-chart": {
+    "num_embeddings": 18,
+    "variance": 2.536644458770752,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0000001192092896,
+    "num_errors": 0
+  },
+  "histogram-marginal": {
+    "num_embeddings": 18,
+    "variance": 3.5327234268188477,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "hive-plot": {
+    "num_embeddings": 18,
+    "variance": 1.9618641138076782,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "horizon-chart": {
+    "num_embeddings": 18,
+    "variance": 1.959438443183899,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "horizontal-bar-chart": {
+    "num_embeddings": 18,
+    "variance": 2.0816643238067627,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "icicle-chart": {
+    "num_embeddings": 18,
+    "variance": 2.226534128189087,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "index-chart": {
+    "num_embeddings": 18,
+    "variance": 2.440873146057129,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "jitter-chart": {
+    "num_embeddings": 18,
+    "variance": 3.619135618209839,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "jump-plot": {
+    "num_embeddings": 18,
+    "variance": 2.620103359222412,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "line-area-chart": {
+    "num_embeddings": 18,
+    "variance": 2.855431318283081,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "line-chart": {
+    "num_embeddings": 18,
+    "variance": 3.5497384071350098,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "line-line-chart": {
+    "num_embeddings": 18,
+    "variance": 2.7888848781585693,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "map-chloropeth": {
+    "num_embeddings": 18,
+    "variance": 3.153710126876831,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "lollipop-chart": {
+    "num_embeddings": 18,
+    "variance": 3.588283061981201,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "map-pie-chart": {
+    "num_embeddings": 18,
+    "variance": 2.054126262664795,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999998807907104,
+    "num_errors": 0
+  },
+  "map-circle-chart": {
+    "num_embeddings": 18,
+    "variance": 1.786669373512268,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "map_with_bubbles": {
+    "num_embeddings": 18,
+    "variance": 2.868605613708496,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "Map_lat_long_hex_bins": {
+    "num_embeddings": 18,
+    "variance": 2.767322063446045,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "map_with_density_marks": {
+    "num_embeddings": 18,
+    "variance": 2.0694453716278076,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0000001192092896,
+    "num_errors": 0
+  },
+  "map_with_makeline": {
+    "num_embeddings": 18,
+    "variance": 2.1391499042510986,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "marimekko-chart": {
+    "num_embeddings": 18,
+    "variance": 2.766995668411255,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "mirrored-distribution": {
+    "num_embeddings": 18,
+    "variance": 2.347630262374878,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "notabilia-chart": {
+    "num_embeddings": 18,
+    "variance": 2.487982749938965,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "network-diagram": {
+    "num_embeddings": 18,
+    "variance": 3.1549949645996094,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "packed-bubbles": {
+    "num_embeddings": 18,
+    "variance": 2.2144172191619873,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "panel-charts": {
+    "num_embeddings": 18,
+    "variance": 3.6794137954711914,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "parallel-coordinates": {
+    "num_embeddings": 18,
+    "variance": 2.3788857460021973,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "pareto-chart": {
+    "num_embeddings": 18,
+    "variance": 2.596085786819458,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "parliament-chart": {
+    "num_embeddings": 18,
+    "variance": 2.028926372528076,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "Pbi_Model_Loading": {
+    "num_embeddings": 18,
+    "variance": 2.6269001960754395,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "Pbi_Model_Load_Error": {
+    "num_embeddings": 18,
+    "variance": 2.3066115379333496,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0000001192092896,
+    "num_errors": 0
+  },
+  "Pbi_Model_Load_Success": {
+    "num_embeddings": 18,
+    "variance": 2.4902420043945312,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999998807907104,
+    "num_errors": 0
+  },
+  "petal-chart": {
+    "num_embeddings": 18,
+    "variance": 3.0148937702178955,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "petal-chart-no-polygon": {
+    "num_embeddings": 18,
+    "variance": 2.6551401615142822,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "pie-chart": {
+    "num_embeddings": 18,
+    "variance": 2.086297035217285,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "plum-pudding": {
+    "num_embeddings": 18,
+    "variance": 1.6462249755859375,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "population-pyramid": {
+    "num_embeddings": 18,
+    "variance": 2.570910692214966,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "progress-bar-chart": {
+    "num_embeddings": 18,
+    "variance": 3.676363945007324,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "radar": {
+    "num_embeddings": 18,
+    "variance": 2.5746614933013916,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999998807907104,
+    "num_errors": 0
+  },
+  "radial-bar-chart": {
+    "num_embeddings": 18,
+    "variance": 3.3001620769500732,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "radial-line": {
+    "num_embeddings": 18,
+    "variance": 2.2703795433044434,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "radial-stacked-area": {
+    "num_embeddings": 18,
+    "variance": 2.3875186443328857,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "radial-stacked-bar-chart": {
+    "num_embeddings": 18,
+    "variance": 2.329101085662842,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999998807907104,
+    "num_errors": 0
+  },
+  "radial-stacked-histogram": {
+    "num_embeddings": 18,
+    "variance": 1.7854927778244019,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "radial-time-series": {
+    "num_embeddings": 18,
+    "variance": 1.7774693965911865,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0000001192092896,
+    "num_errors": 0
+  },
+  "ridgeline-joy-matplotlib": {
+    "num_embeddings": 18,
+    "variance": 2.76820707321167,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "ridgeline-plot": {
+    "num_embeddings": 18,
+    "variance": 2.6382617950439453,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "sankey-horizontal": {
+    "num_embeddings": 18,
+    "variance": 2.7595934867858887,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "sankey_diagram_vertical": {
+    "num_embeddings": 18,
+    "variance": 2.482006549835205,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "sankey-radial": {
+    "num_embeddings": 18,
+    "variance": 2.1076807975769043,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "scatterplot": {
+    "num_embeddings": 18,
+    "variance": 3.4373011589050293,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "scatter-bands": {
+    "num_embeddings": 18,
+    "variance": 3.00687313079834,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "scatter_plot_hexbin": {
+    "num_embeddings": 18,
+    "variance": 2.8812968730926514,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "scatterplot-with-totals": {
+    "num_embeddings": 18,
+    "variance": 2.3151485919952393,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "slope-graph": {
+    "num_embeddings": 18,
+    "variance": 3.1289658546447754,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "scatter_plot_with_size": {
+    "num_embeddings": 18,
+    "variance": 2.8736846446990967,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "slope_graph_sankey_style": {
+    "num_embeddings": 18,
+    "variance": 3.0703108310699463,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "slope-graph-curvy": {
+    "num_embeddings": 18,
+    "variance": 2.099693775177002,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0000001192092896,
+    "num_errors": 0
+  },
+  "spiral": {
+    "num_embeddings": 18,
+    "variance": 2.748523712158203,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "sparkline": {
+    "num_embeddings": 18,
+    "variance": 2.914271354675293,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "stacked-bar-chart": {
+    "num_embeddings": 18,
+    "variance": 3.3929288387298584,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "stacked-area-chart": {
+    "num_embeddings": 18,
+    "variance": 2.6927011013031006,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "stream-graph": {
+    "num_embeddings": 18,
+    "variance": 2.589179277420044,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "step-chart": {
+    "num_embeddings": 18,
+    "variance": 2.280937433242798,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "tadpole-chart": {
+    "num_embeddings": 18,
+    "variance": 3.0680713653564453,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "sunburst_diagram": {
+    "num_embeddings": 18,
+    "variance": 2.119584560394287,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "timeline": {
+    "num_embeddings": 18,
+    "variance": 3.525768756866455,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999998807907104,
+    "num_errors": 0
+  },
+  "ternary-plot": {
+    "num_embeddings": 18,
+    "variance": 2.143155336380005,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "timeline-curvy": {
+    "num_embeddings": 18,
+    "variance": 3.9253575801849365,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "timeline-circles": {
+    "num_embeddings": 18,
+    "variance": 2.5693559646606445,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "tree-diagram-radial": {
+    "num_embeddings": 18,
+    "variance": 1.9467086791992188,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "tree-diagram": {
+    "num_embeddings": 18,
+    "variance": 3.1101489067077637,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "unit-chart": {
+    "num_embeddings": 18,
+    "variance": 3.6093461513519287,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "treemap": {
+    "num_embeddings": 18,
+    "variance": 2.7624588012695312,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  },
+  "waffle-chart": {
+    "num_embeddings": 18,
+    "variance": 2.2366106510162354,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0000001192092896,
+    "num_errors": 0
+  },
+  "unit-histogram": {
+    "num_embeddings": 18,
+    "variance": 2.653693437576294,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "waterfall-chart": {
+    "num_embeddings": 18,
+    "variance": 3.0496628284454346,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "waffle_plum_pudding_chart": {
+    "num_embeddings": 18,
+    "variance": 3.001915216445923,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "win_loss_barcode_chart": {
+    "num_embeddings": 18,
+    "variance": 2.9876534938812256,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "waterfall-chart-connected": {
+    "num_embeddings": 18,
+    "variance": 2.1729648113250732,
+    "embedding_dim": 768,
+    "prototype_norm": 1.0,
+    "num_errors": 0
+  },
+  "word-cloud": {
+    "num_embeddings": 18,
+    "variance": 3.076225996017456,
+    "embedding_dim": 768,
+    "prototype_norm": 0.9999999403953552,
+    "num_errors": 0
+  }
+}
